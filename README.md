@@ -18,5 +18,5 @@ Now you have your solution, there should be a Premake Project inside it, to upda
 From here you should be able to build using visual studio.
 
 # Contributing
-If you would like to contribute to this project please fork the repository, make a branch for your work and make a pull request when you are ready.
+If you would like to contribute to this project please fork the repository, make a branch for your work and make a pull request when you are ready. No LLM usage allowed, human written contributions only.
 The style guide for this project can be found here [Style Guide](https://github.com/yanniknelson/EsoProg/wiki/Style-Guide)
